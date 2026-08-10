@@ -1,0 +1,6 @@
+{
+  "name": "متجر ملفِت للتيشيرتات - Molfet Store",
+  "description": "متجر تيشيرتات Molfet مع لوحة تحكم أدمن لإضافة المنتجات، تسجيل الدخول، ومتابعة وإدارة الطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
